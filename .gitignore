@@ -1,0 +1,6 @@
+# the local forwarder to WIP.md (and LOCAL.md), for Claude Code
+CLAUDE.md
+# where the repositories are checked out on the owner's machine
+LOCAL.md
+# Claude Code worktrees and settings
+.claude/
