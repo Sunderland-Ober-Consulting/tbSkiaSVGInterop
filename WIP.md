@@ -68,7 +68,8 @@ text. **This bridge is ours to write, so that Wayne does not have to** (owner, 2
 - **Wayne Phillips' own sources are never used**: not fetched, not looked for, not kept.
 - **Skia's text**: Skia's headers are BSD-3-Clause and may be adapted with the notice kept; the
   rendered skia.org pages are not a source.
-- **Commits**: concise one-line messages; no `Co-Authored-By:` or "Generated with" trailer. Never
-  push without the owner's request. `gh` is read-only; anything that writes to GitHub is the owner's.
+- **Commits**: concise one-line messages; no `Co-Authored-By:` or "Generated with" trailer.
+- **A session works only locally; the owner manages the pushes.** A session never pushes, and
+  never offers to. `gh` is read-only; anything that writes to GitHub is the owner's.
 - **Prose** is plain English for an international audience: active voice, present tense, one idea
   per sentence, no imported metaphors, no vague compliments.
