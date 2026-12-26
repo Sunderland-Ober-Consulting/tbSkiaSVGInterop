@@ -12,6 +12,7 @@ loaded automatically**: open the one covering what you are about to change.
 | About to | Read first |
 |---|---|
 | call tbSkia, or decide what the recorder carries | [topics/tbSkia.md](topics/tbSkia.md) --- what is known of the package, and what a raster-only build lacks |
+| write or run a build or test job | [modules/PicoLanes/AGENTS.md](modules/PicoLanes/AGENTS.md) --- the rules for a project that uses Lanes, and the order to read its `spec/` in |
 
 **Where a note belongs: this file holds what every session must follow.** A rule or a fact that
 only one kind of work needs goes in the `topics/` file that work opens first, with a row in the
@@ -37,12 +38,19 @@ text. **This bridge is ours to write, so that Wayne does not have to** (owner, 2
   8, taken with every other recommendation there): an `.skp` is private to a Skia version, and
   playing back an `SkPicture` needs an `SkCanvas` subclass that twinBASIC cannot make.
 
+## Decisions (owner, 2026-12-26)
+
+- **Build and test jobs run under PicoLanes** (Drover and Warden). It is the submodule
+  `modules/PicoLanes`, pinned at a release tag: now `spec-0.29.0`, release 0.29.0. A fresh clone
+  needs `git submodule update --init`. Moving the submodule to another tag is the owner's to do.
+
 ## The repositories around this one
 
 | Repository | What it has to do with this one |
 |---|---|
 | [tbIDEAutomation](https://github.com/Sunderland-Ober-Consulting/tbIDEAutomation) | the protocol whose `capture.vector` this serves; its `spec/SPEC.md` section 8.2 is the SVG's contract and section 8.3 the IDE's obligation, to draw a subtree into the recorder it is handed |
 | [twinBASIC documentation](https://github.com/twinbasic/documentation) | the first consumer of the SVG pictures, and the tbSkia reference pages |
+| [PicoLanes](https://github.com/Sunderland-Ober-Consulting/PicoLanes) | Drover and Warden, which run this repository's build and test jobs; the submodule `modules/PicoLanes`. A fault in it is reported to the owner, never edited from here |
 
 ## Local checkouts and git
 
