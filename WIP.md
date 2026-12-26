@@ -49,10 +49,10 @@ text. **This bridge is ours to write, so that Wayne does not have to** (owner, 2
 - **Repositories are named by their origins.** Where they are checked out on the owner's machine
   is in `LOCAL.md`, which git ignores and `CLAUDE.md` also imports. A checkout's path never goes
   into a committed file.
-- **This repository uses SHA-256 object names**, as tbLauncher and tbIDEAutomation do. A SHA-1
-  repository, such as the documentation repository, cannot be fetched from: carry history across
-  with `git fast-export` in the source piped into `git fast-import` here, which writes every
-  object anew.
+- **This repository uses SHA-1 object names**, as tbLauncher, tbIDEAutomation and the
+  documentation repository do, so history can be fetched from them directly. A SHA-256
+  repository cannot be fetched from: carry its history across with `git fast-export` in the
+  source piped into `git fast-import` here, which writes every object anew.
 
 ## Rules
 
