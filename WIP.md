@@ -41,7 +41,7 @@ text. **This bridge is ours to write, so that Wayne does not have to** (owner, 2
 ## Decisions (owner, 2026-12-26)
 
 - **Build and test jobs run under PicoLanes** (Drover and Warden). It is the submodule
-  `modules/PicoLanes`, pinned at a release tag: now `spec-0.29.0`, release 0.29.0. A fresh clone
+  `modules/PicoLanes`, pinned at a release tag: now `spec-0.29.2`, release 0.29.2. A fresh clone
   needs `git submodule update --init`. Moving the submodule to another tag is the owner's to do.
 
 ## The repositories around this one
